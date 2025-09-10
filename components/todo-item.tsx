@@ -14,7 +14,7 @@ export default function TodoItem({ todo }: { todo: Todo }) {
 
   const handleSaveEdit = () => {
     if (editText.trim()) {
-      updateTodo(todo.id, editText);
+      updateTodo(todo.id, { text: editText.trim() });
       setIsEditing(false);
     }
   };
